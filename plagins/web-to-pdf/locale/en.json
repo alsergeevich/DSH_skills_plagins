@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Web to PDF",
+    "description": "Converts web pages into PDF via headless Chrome: one page, an explicit list of pages merged into a series, or automatically discovered book chapters (mdBook table of contents or rel=\"next\" chain). The web_to_pdf tool accepts url, urls (explicit list), discoverBook (auto-discovery from url), output, and maxPages. Results are written to the session working directory. Requires Chrome or Chromium (override the path with DSH_WEB2PDF_CHROME). Single-page conversion is limited to one web page; book discovery defaults to 200 chapters and each page has a 120 s timeout."
+  }
+}

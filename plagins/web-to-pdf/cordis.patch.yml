@@ -1,0 +1,3 @@
+- insert:
+    - id: web-to-pdf
+      name: '@local/web-to-pdf'

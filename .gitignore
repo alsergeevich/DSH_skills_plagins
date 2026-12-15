@@ -1,0 +1,4 @@
+.dsh/
+node_modules/
+.tmp-pdf/
+*.log
